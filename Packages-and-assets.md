@@ -16,6 +16,6 @@ version: 5.1.1
 documentation: https://docs.unity3d.com/Packages/com.unity.probuilder@5.1/manual/index.html
 
 ### Unity Testing 
-to create automated tests, code should be created so it is testable. 
+to create automated tests, code should be created so it is testable.
 documentation: https://docs.unity3d.com/Packages/com.unity.test-framework@2.0/manual/index.html
 
