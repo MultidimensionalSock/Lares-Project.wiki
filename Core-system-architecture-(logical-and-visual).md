@@ -1,13 +1,22 @@
-Core mechanics are components which are always active and control aspects of the gameplay for the player. This includes but is not limited to: inventory, quest system, map, settings, save mechanics, character, etc.
+The core systems of the games are systems that are always active and control elements of gameplay. All of these core elements are what are accessible via the toggleable in game menu. 
 
-These are always held together split into two parts: core logical and core visible but are both part of the core scene/object. Core logical controls information going into the visual aspect, which includes the HUD and in the toggleable game UI. 
+The core system object contains two seperate child objects, logical and visual, with logical holding the functionality and data objects and visual controlling the forward facing UI of the game. Logical acts as a feed for the visual side as well as handling its actual mechanic. 
 
-Each part of this should be built as a seperate modules. That appear visually together in the file system via sharing a parent object. 
+Each mechanic listed below will have its own object it is developed on which will be added as a child to logical, it will then have an associated visual element, some core logical systems may share a visual screen e.g. the weapons logical object is integrated as part of the character page. 
 
 # inventory 
 ## logical
 ## data structures 
 Every possible inventory item is stored in a scriptable object with a custom data structure for the inventory items. 
+
+InventoryItem 
+{
+int itemID, 
+string description, 
+Image itemImage
+delegate onUse, 
+enum ItemType { Recovery, Materials, KeyItems }
+}
 
 Shops may then have a list of itemIDs with an associated buying and selling price for each. 
 
