@@ -9,13 +9,6 @@ Each part of this should be built as a seperate modules. That appear visually to
 ## data structures 
 Every possible inventory item is stored in a scriptable object with a custom data structure for the inventory items. 
 
-Proposed structure: 
-- int itemID 
-- string itemName
-- image itemImage
-- string itemDescription 
-- delegate onUse() 
-
 Shops may then have a list of itemIDs with an associated buying and selling price for each. 
 
 # quest system 
@@ -30,7 +23,8 @@ Proposed structure:
 
 More can be added to this as needed but ideally at least these should be stored. This will also allow for the save file to save the quest ID and which step it is on to track where the player is in the game easily. 
 
-# map
-# settings 
 # character 
-# save mechanic 
+# settings 
+# save 
+# information 
+# map 
