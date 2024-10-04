@@ -8,7 +8,7 @@ You must find the cause by finding out information through doing quests for the 
 * World Building 
 
 ### Genre 
-Detective, RPG
+Role Playing Game 
 
 ### Target Audience 
 Young Adults, 15+
