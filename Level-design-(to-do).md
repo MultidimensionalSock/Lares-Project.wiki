@@ -20,5 +20,5 @@ Alex input here and my stuff need to put all areas below
 ![image](https://github.com/user-attachments/assets/7ce1091e-e9b0-4861-9df0-1185f9cdb1b7)
 
 # the lab
+- part of factory area now 
 # Forest 
-# radio tower 
