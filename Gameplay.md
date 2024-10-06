@@ -2,7 +2,7 @@
 ![Gameplay Loop Image](https://github.com/user-attachments/assets/3962a87e-4711-48b7-965c-84006b6f0dfd)
 
 # Controls
-![Control Layout Image](https://github.com/user-attachments/assets/8876e30d-eef9-45b8-b944-c49a2486cc2e)
+![image](https://github.com/user-attachments/assets/293d4312-afe3-4da5-a971-2c737600608f)
 | Action | PC controls | Controller | 
 | ------ | ----------- | ---------- | 
 | MovePlayer | WASD | Left Stick |
