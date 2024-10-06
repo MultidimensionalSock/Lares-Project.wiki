@@ -28,8 +28,5 @@ Proposed structure:
 
 More can be added to this as needed but ideally at least these should be stored. This will also allow for the save file to save the quest ID and which step it is on to track where the player is in the game easily. 
 
-# character 
 # settings 
 # save 
-# information 
-# map?
