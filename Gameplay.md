@@ -3,6 +3,21 @@
 
 # Controls
 ![Control Layout Image](https://github.com/user-attachments/assets/8876e30d-eef9-45b8-b944-c49a2486cc2e)
+| Action | PC controls | Controller | 
+| ------ | ----------- | ---------- | 
+| MovePlayer | WASD | Left Stick |
+| MoveCamera | Mouse | Right Stick |
+| HeavyAttack | Right Button (mouse) | Button North |
+| Interact | F | Button East |
+| Jump | space | Button South |
+| LightAttack | Left Button (mouse) | Button West | 
+| OpenMenu | Tab | Start |
+| MagicAttack1 | Q | LB | 
+| MagicAttack2 | R | RB |
+| LockOn | X | LT |
+| Evade | E | RT (press) |
+| Sprint | Left Shift | RT (hold) |
+| Pause | Esc | Start |
 
 # Mechanics and Features 
 
