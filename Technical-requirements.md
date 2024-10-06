@@ -21,28 +21,7 @@ branches all perform a different function in the project for organization purpos
 # level hierarchy 
 
 # folder structure
-Assets 
----Art
------Area 
---------Models 
---------Materials 
---------Textures
-Audio 
----Music
----Sound effects
-Battle System
----AI 
-------Tools 
-------Scripts
----Battle Scripts 
----Player 
----Level
----Packages
----Mechanics 
-------Mechanic name 
----------Scripts 
----------UI
----DDOL Mechanics
+
 
 
 # coding standards
