@@ -36,4 +36,4 @@ More can be added to this as needed but ideally at least these should be stored.
 # settings 
 # save 
 # information 
-# map 
+# map?
