@@ -1,7 +1,6 @@
 The core systems of the games are systems that are always active and control elements of gameplay. 
 
 # inventory 
-## logical
 ## data structures 
 Every possible inventory item is stored in a scriptable object with a custom data structure for the inventory items. 
 
