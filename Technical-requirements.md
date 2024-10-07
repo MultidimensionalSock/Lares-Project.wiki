@@ -14,9 +14,9 @@ branches all perform a different function in the project for organization purpos
 | ----------- | ------- | ---------- | --------- |
 | master | most recent version of the project that is fully working, releasable | N/A | N/A |
 | develop | integration of new features for user acceptance testing and performing test cases | master | N/A |
-| features/ | brand new features being developed | develop | master |
+| features/ | brand new features being developed | develop | develop |
 | bug/ | bug fixes | develop | branch of the bug |
-| misc/ | not features and not bugs | develop | master | 
+| misc/ | not features and not bugs | develop | develop | 
 
 # level hierarchy 
 
