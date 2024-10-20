@@ -6,7 +6,10 @@ Alex input here and my stuff need to put all areas below
 
 #map
 the below concepts were made with tiny glade to get an idea of the level flow and buildings prior to building the blockout
-![2024-10-20 12-14-29](https://github.com/user-attachments/assets/3c3a4e20-bf7b-48a6-9d7f-3e923426d597)
+![2024-10-20 12-31-44](https://github.com/user-attachments/assets/48879abc-47a9-43d0-86f4-3614b92ab8e6)
+![2024-10-20 12-31-56](https://github.com/user-attachments/assets/8df34243-d784-4915-968e-d105b7c0e6bd)
+![2024-10-20 12-32-17](https://github.com/user-attachments/assets/35deebd6-278a-4e62-9992-6c56a6f947ad)
+
 
 # Junkyard 
 ![image](https://github.com/user-attachments/assets/02cbb203-9d7f-4c16-b31f-a9a223d3bb57)
