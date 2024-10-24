@@ -1,4 +1,8 @@
-The core systems of the games are systems that are always active and control elements of gameplay. Data held in DDOL is persistent between gameplay sessions. 
+DDOL (dont destroy on load) systems are always active and control elements of gameplay. Data held in DDOL is persistent between gameplay systems (so long as it's saved). 
+
+Data that needs to be referenced between scene loadings or game sessions should be saved to and referenced from DDOL.
+
+Not all objects in the game marked as don't destroy on load count under DDOL e.g. UI 
 
 # inventory 
 ## data structures 
