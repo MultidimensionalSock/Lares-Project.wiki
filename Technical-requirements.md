@@ -8,15 +8,19 @@ audio: WAV/ MP3
 
 images: PNG
 
-# branching structure 
-branches all perform a different function in the project for organization purposes. There is an order that branches are pushed to ensure they work correctly before being integrated into the main project 
+# Branching Structure 
+Branches all perform a different function in the project for organization purposes. 
+There is an order that branches are pushed to ensure they work correctly before being integrated into the main project. 
 | Branch name | Purpose | merge into | pull from |
 | ----------- | ------- | ---------- | --------- |
-| master | most recent version of the project that is fully working, releasable | N/A | N/A |
-| develop | integration of new features for user acceptance testing and performing test cases | master | N/A |
-| features/ | brand new features being developed | develop | develop |
-| bug/ | bug fixes | develop | branch of the bug |
-| misc/ | not features and not bugs | develop | develop | 
+| master | The latest releasable version of the project once a release has been finalised | N/A | releases/ |
+| hotfixes/ | Hotfixes for the latest release if critical bug(s) are discovered after release | master & develop | master |
+| releases/ | The current planned release for the public | master | develop |
+| develop | A branch that holds all work completed to date, pulling from both branches hierarchically above and below | releases/ | master |
+| patches/ | Where features or otherwise are merged together where they are interconnected, or would cause conflicts. | develop | features/ & develop |  
+| features/ | Brand-new features being developed | develop | develop |
+| bugs/ | Bug fixes | develop | branch containing the bug |
+| misc/ | Miscellaneous branches that do not directly fall under any other category. | develop | develop | 
 
 # level hierarchy 
 
